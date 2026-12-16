@@ -3,4 +3,4 @@ percentage = int(input("Enter a Percentage =>"))
 if percentage >= 35:
     print("Student is pass")
 else :
-    print("Student is fail")    
+    print("Sgittudent is fail")    
