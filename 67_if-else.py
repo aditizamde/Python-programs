@@ -6,4 +6,4 @@ password = input("Enter  Password : ")
 if username == USER and password == PASSWORD :
     print("login successfully")
 else :
-    print("login invalid ")    
+    print("ivalid username and password ")    
