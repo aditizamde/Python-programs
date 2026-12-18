@@ -1,7 +1,7 @@
-# Write a program to check whether a character is an special symbol or not. 
-character = input("Enter a chracter :")
-if len(character) == 1 and  not character.isalnum () and not character.isspace():
-    print("character is symbol")
+# Write a program to accept salary and credit score and determine loan eligibility.
+salary = eval(input("Enter a salary = "))
+score = eval(input("Enter a score = "))
+if salary >= 25000 and score >= 700 :
+       print(" Eligible for Loan ")
 else :
-    print("charcter is not symbol")    
-
+       print("Not Eligible for Loan")       
